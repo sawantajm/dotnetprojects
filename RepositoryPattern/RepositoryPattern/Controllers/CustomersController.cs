@@ -20,10 +20,15 @@ namespace RepositoryPattern.Controllers
         }
 
         [HttpGet]
-        public async Task<IActionResult> GetAllCustomer()
+        public async Task<IActionResult> GetAllCustomer(int page=1, int pagesize=10)
         {
             var GetAllCustomer = await _customerRepository.GetAllAsync();
-            var customerDtos = GetAllCustomer.Select(C => new CustomerDTO
+            
+            var totalpageCount = GetAllCustomer.Count();
+            var totalPages = (int)Math.Ceiling((decimal)totalpageCount / pagesize);
+            var CustomerPerPage = GetAllCustomer.Skip((page-1) * pagesize).Take(pagesize);
+
+            var customerDtos = CustomerPerPage.Select(C => new CustomerDTO
             {
                 CustomerId = C.CustomerId,
                 FullName = C.FullName,
