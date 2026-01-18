@@ -30,3 +30,4 @@ D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\staticw
 D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\staticwebassets.build.json
 D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\staticwebassets.build.json
 D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\staticwebassets.build.json
+D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\staticwebassets.build.json

@@ -147,3 +147,4 @@ D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\refint\
 D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\RepositoryPattern.pdb
 D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\RepositoryPattern.genruntimeconfig.cache
 D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\obj\Debug\net8.0\ref\RepositoryPattern.dll
+D:\.NetCoreLearning\RepositoryPattern\RepositoryPattern\bin\Debug\net8.0\Newtonsoft.Json.dll

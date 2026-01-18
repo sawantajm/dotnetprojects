@@ -193,6 +193,23 @@ namespace LINQPractis
                     Console.WriteLine($"\t{emp.LastName} {emp.FirstName}");
                 }
             }
+
+            //Select Top to employee salary
+            var toptwosalaries = employeeList
+                                    .Select(e => e.AnnualSalary)
+                                   .OrderByDescending(e => e)
+                                   .Take(2)
+                                   .ToList();
+
+            //Second Highest salary 
+
+            var secondhighestSalaries = employeeList
+                 .Select(e => e.AnnualSalary)
+                .Distinct()
+                .OrderByDescending(e => e)
+                .Skip(1)
+                .FirstOrDefault();0                                                                              
+
         }
     }
 }

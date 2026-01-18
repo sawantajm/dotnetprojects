@@ -12,10 +12,13 @@ namespace RepositoryPattern.Controllers
     public class CategoriesController : ControllerBase
     {
         private readonly ICategoryRepository _categoryrepository;
+        private readonly ILogger<CategoriesController> _logger;
 
-        public CategoriesController(ICategoryRepository categoryrepository)
+        public CategoriesController(ICategoryRepository categoryrepository, ILogger<CategoriesController> logger)
         {
             _categoryrepository = categoryrepository;
+            _logger = logger;
+            logger.LogInformation("CategoriesController initialized.");
         }
 
         [HttpGet]
@@ -28,6 +31,7 @@ namespace RepositoryPattern.Controllers
                 CategoryId = C.CategoryId,
                 Description = C.Description
             });
+            _logger.LogInformation($" GetCategories all categories.");
             return Ok(CategoryDto);
         }
         [HttpGet("{id}")]
@@ -45,7 +49,7 @@ namespace RepositoryPattern.Controllers
                 CategoryId = categoryById.CategoryId,
                 Description = categoryById.Description
             };
-
+            _logger.LogInformation($" GetCategories all categories by id {categoryById.CategoryId} :{categoryByIdDto.CategoryId},{categoryByIdDto.Name}" );
             return Ok(categoryByIdDto);
 
         }
@@ -68,6 +72,18 @@ namespace RepositoryPattern.Controllers
             await _categoryrepository.SaveAsync();
             categoryDTO.CategoryId = category.CategoryId;
             return Ok(categoryDTO);
+        }
+
+        // for checking the global exeptionhandling from conroller without any code chnage in controller.
+        [HttpGet("GlobalExptionHandling/{id}")]
+        public async Task<IActionResult> GeDataForGlobalExceptionHandling(int id)
+        {
+            List<Category> list = new List<Category>();
+
+            list.Add(new Category { CategoryId = 1, Name = "ABC", Description = "ABDC" });
+            var cat = list.Where(c => c.CategoryId == id).First();
+
+             return Ok(cat);
         }
     }
 }

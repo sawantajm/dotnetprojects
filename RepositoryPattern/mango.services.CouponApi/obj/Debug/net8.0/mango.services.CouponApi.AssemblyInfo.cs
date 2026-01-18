@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("mango.services.CouponApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0eb1c0ad284e370c933136bdba2c78f30574fcab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b3ed8d092052de6840f25f2bc89ed4d5fc3d9d7")]
 [assembly: System.Reflection.AssemblyProductAttribute("mango.services.CouponApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("mango.services.CouponApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

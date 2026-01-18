@@ -1,0 +1,11 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    @Html.TextBox("EmployeeName", null, new { @class = "form-control" })
+    @Html.RadioButton("Gender", "Female", false, new { @class = "form-check-input" })
+    @Html.RadioButton("Gender", "Male", false, new { @class = "form-check-input" })
+</div>

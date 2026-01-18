@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Reverse_String")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+388784e8d99d313570a7826382bf6d2527284fd9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b3ed8d092052de6840f25f2bc89ed4d5fc3d9d7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Reverse_String")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Reverse_String")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

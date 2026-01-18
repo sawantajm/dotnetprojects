@@ -1,0 +1,168 @@
+[
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.ActionFiltercontroller",
+    "Method": "ExecutionTimeDemo",
+    "RelativePath": "api/ActionFilter/execution-time",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.ActionFiltercontroller",
+    "Method": "LogRequestResponseDemo",
+    "RelativePath": "api/ActionFilter/log-request-response",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "sampleParam",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.ActionFiltercontroller",
+    "Method": "StandardizedResponseDemo",
+    "RelativePath": "api/ActionFilter/standardized-response",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.ActionFiltercontroller",
+    "Method": "ValidateInputDemo",
+    "RelativePath": "api/ActionFilter/validate-input",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "StartDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "EndDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.DemoExceptionFilterController",
+    "Method": "ThrowArgumentException",
+    "RelativePath": "api/DemoExceptionFilter/argument",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.DemoExceptionFilterController",
+    "Method": "ThrowNotFoundException",
+    "RelativePath": "api/DemoExceptionFilter/notfound",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.DemoExceptionFilterController",
+    "Method": "GetOk",
+    "RelativePath": "api/DemoExceptionFilter/ok",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.DemoExceptionFilterController",
+    "Method": "ThrowUnexpectedException",
+    "RelativePath": "api/DemoExceptionFilter/unexpected",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.WeatherController_with_Filter",
+    "Method": "GetWeatherForecast",
+    "RelativePath": "api/WeatherController_with_Filter/forecast/{city}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "city",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.WeatherController_with_Filter",
+    "Method": "GetLimitedWeatherForecast",
+    "RelativePath": "api/WeatherController_with_Filter/limited-forecast/{city}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "city",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.WeatherController_with_Filter",
+    "Method": "GetOpenWeather",
+    "RelativePath": "api/WeatherController_with_Filter/open/{city}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "city",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FilterImplemetation_using_dont_Api.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[FilterImplemetation_using_dont_Api.WeatherForecast, FilterImplemetation_using_dont_Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

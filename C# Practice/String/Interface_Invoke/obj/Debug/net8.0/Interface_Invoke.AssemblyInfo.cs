@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Interface_Invoke")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0eb1c0ad284e370c933136bdba2c78f30574fcab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8a9bc5e129c4533c3d783588f61ec2a9e242e33d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Interface_Invoke")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Interface_Invoke")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

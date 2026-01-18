@@ -21,6 +21,12 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mango.services.CouponApi", 
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "mango.Web", "mango.Web\mango.Web.csproj", "{7DB23661-0BDF-4DA9-8ED5-E398F694E34A}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FilterImplemetation", "FilterImplemetation", "{5EA4F1C8-DA41-4F65-91E1-AC5BEFF8F5C7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FilterImplemetation_using_dont_Api", "FilterImplemetation_using_dont_Api\FilterImplemetation_using_dont_Api.csproj", "{EF5A133F-6AF0-440A-A36B-5C90C2177E2B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "NewFolder1", "NewFolder1", "{5B4900FC-D88A-4DC3-A6F7-22007972B169}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -47,6 +53,10 @@ Global
 		{7DB23661-0BDF-4DA9-8ED5-E398F694E34A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7DB23661-0BDF-4DA9-8ED5-E398F694E34A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7DB23661-0BDF-4DA9-8ED5-E398F694E34A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF5A133F-6AF0-440A-A36B-5C90C2177E2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF5A133F-6AF0-440A-A36B-5C90C2177E2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF5A133F-6AF0-440A-A36B-5C90C2177E2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF5A133F-6AF0-440A-A36B-5C90C2177E2B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -56,5 +66,7 @@ Global
 		{B2F88962-BB66-4FFA-B01A-0EDEB7185059} = {DB4753C4-E5D4-4A18-AEDF-2FFFD70611B3}
 		{AF462192-4D5F-4CAA-B317-08FBC8B7495B} = {DB4753C4-E5D4-4A18-AEDF-2FFFD70611B3}
 		{7DB23661-0BDF-4DA9-8ED5-E398F694E34A} = {C0951B17-BCCB-4467-B493-D02A7F78ABA0}
+		{EF5A133F-6AF0-440A-A36B-5C90C2177E2B} = {5EA4F1C8-DA41-4F65-91E1-AC5BEFF8F5C7}
+		{5B4900FC-D88A-4DC3-A6F7-22007972B169} = {5EA4F1C8-DA41-4F65-91E1-AC5BEFF8F5C7}
 	EndGlobalSection
 EndGlobal

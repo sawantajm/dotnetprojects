@@ -1,0 +1,6 @@
+@FilterImplemetation_using_dont_Api_HostAddress = http://localhost:5118
+
+GET {{FilterImplemetation_using_dont_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

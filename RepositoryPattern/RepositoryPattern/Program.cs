@@ -1,5 +1,6 @@
 
 using Microsoft.EntityFrameworkCore;
+using RepositoryPattern.CutomMiddleware;
 using RepositoryPattern.Data;
 using RepositoryPattern.Repositories;
 using RepositoryPattern.Repositories.Implementations;
@@ -42,7 +43,7 @@ namespace RepositoryPattern
                 app.UseSwagger();
                 app.UseSwaggerUI();
             }
-
+            app.UseMiddleware<GlobalErrorHandling>();
             app.UseAuthorization();
             app.UseHttpsRedirection();
 

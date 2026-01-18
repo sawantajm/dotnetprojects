@@ -7,16 +7,16 @@
       "RelativeMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|solutionrelative:linqpractis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|d:\\.netcorelearning\\linqpractis\\linqpractis\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|solutionrelative:linqpractis\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|d:\\.netcorelearning\\linqpractis\\linqpractis\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|solutionrelative:linqpractis\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|d:\\.netcorelearning\\linqpractis\\linqpractis\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|solutionrelative:linqpractis\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|d:\\.netcorelearning\\linqpractis\\linqpractis\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|solutionrelative:linqpractis\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|d:\\.netcorelearning\\linqpractis\\linqpractis\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|solutionrelative:linqpractis\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{742BE6F5-A0F5-4668-9F7C-A8321D877B21}|LINQPractis\\LINQPractis.csproj|d:\\.netcorelearning\\linqpractis\\linqpractis\\extentions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -32,6 +32,20 @@
           "DockedWidth": 200,
           "SelectedChildIndex": 12,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Data.cs",
+              "DocumentMoniker": "D:\\.NetCoreLearning\\LINQPractis\\LINQPractis\\Data.cs",
+              "RelativeDocumentMoniker": "LINQPractis\\Data.cs",
+              "ToolTip": "D:\\.NetCoreLearning\\LINQPractis\\LINQPractis\\Data.cs",
+              "RelativeToolTip": "LINQPractis\\Data.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwE4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T18:14:47.077Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -74,7 +88,8 @@
               "RelativeToolTip": "LINQPractis\\Extentions.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-30T16:20:05.083Z"
+              "WhenOpened": "2025-07-30T16:20:05.083Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -86,11 +101,12 @@
               "RelativeToolTip": "LINQPractis\\Department.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T18:23:14.122Z"
+              "WhenOpened": "2025-07-29T18:23:14.122Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "Employee.cs",
               "DocumentMoniker": "D:\\.NetCoreLearning\\LINQPractis\\LINQPractis\\Employee.cs",
               "RelativeDocumentMoniker": "LINQPractis\\Employee.cs",
@@ -98,19 +114,7 @@
               "RelativeToolTip": "LINQPractis\\Employee.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T18:16:31.097Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Data.cs",
-              "DocumentMoniker": "D:\\.NetCoreLearning\\LINQPractis\\LINQPractis\\Data.cs",
-              "RelativeDocumentMoniker": "LINQPractis\\Data.cs",
-              "ToolTip": "D:\\.NetCoreLearning\\LINQPractis\\LINQPractis\\Data.cs",
-              "RelativeToolTip": "LINQPractis\\Data.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAcwE4AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-29T18:14:47.077Z",
+              "WhenOpened": "2025-07-29T18:16:31.097Z",
               "EditorCaption": ""
             },
             {
@@ -121,7 +125,7 @@
               "RelativeDocumentMoniker": "LINQPractis\\Program.cs",
               "ToolTip": "D:\\.NetCoreLearning\\LINQPractis\\LINQPractis\\Program.cs",
               "RelativeToolTip": "LINQPractis\\Program.cs",
-              "ViewState": "AgIAAJEAAAAAAAAAAAAiwK0AAAALAAAAAAAAAA==",
+              "ViewState": "AgIAALIAAAAAAAAAAAAQwMAAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-07-29T17:48:57.282Z",
               "EditorCaption": ""

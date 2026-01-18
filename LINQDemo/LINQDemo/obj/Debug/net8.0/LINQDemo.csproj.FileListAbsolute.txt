@@ -1,0 +1,15 @@
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\LINQDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\LINQDemo.AssemblyInfoInputs.cache
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\LINQDemo.AssemblyInfo.cs
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\LINQDemo.csproj.CoreCompileInputs.cache
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\LINQDemo.sourcelink.json
+D:\.NetCoreLearning\LINQDemo\LINQDemo\bin\Debug\net8.0\LINQDemo.exe
+D:\.NetCoreLearning\LINQDemo\LINQDemo\bin\Debug\net8.0\LINQDemo.deps.json
+D:\.NetCoreLearning\LINQDemo\LINQDemo\bin\Debug\net8.0\LINQDemo.runtimeconfig.json
+D:\.NetCoreLearning\LINQDemo\LINQDemo\bin\Debug\net8.0\LINQDemo.dll
+D:\.NetCoreLearning\LINQDemo\LINQDemo\bin\Debug\net8.0\LINQDemo.pdb
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\LINQDemo.dll
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\refint\LINQDemo.dll
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\LINQDemo.pdb
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\LINQDemo.genruntimeconfig.cache
+D:\.NetCoreLearning\LINQDemo\LINQDemo\obj\Debug\net8.0\ref\LINQDemo.dll

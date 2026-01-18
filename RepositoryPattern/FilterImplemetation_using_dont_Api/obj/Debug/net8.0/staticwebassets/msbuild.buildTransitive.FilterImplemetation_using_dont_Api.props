@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\FilterImplemetation_using_dont_Api.props" />
+</Project>

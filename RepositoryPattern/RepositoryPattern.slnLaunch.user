@@ -11,7 +11,7 @@
         "Action": "Start"
       },
       {
-        "Path": "mango.services.CouponApi\\mango.services.CouponApi.csproj",
+        "Path": "mango.Web\\mango.Web.csproj",
         "Action": "Start"
       }
     ]
